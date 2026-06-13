@@ -1,0 +1,277 @@
+.hero-section {
+    padding-top: 10rem;
+    /* Space for fixed header */
+    padding-bottom: 5rem;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+/* Text Side */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(30, 30, 40, 0.6);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: 2rem;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--primary-color);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.highlight-cyan {
+    color: var(--primary-color);
+}
+
+.highlight-purple {
+    color: var(--secondary-color);
+}
+
+/* Gradient text effect specifically for "Real Projects" matching the image better */
+background: linear-gradient(90deg, var(--primary-color), #5eecff);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    max-width: 500px;
+    margin-bottom: 2.5rem;
+    line-height: 1.8;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    /* Image shows white text mostly, or black on cyan */
+    /* Actually looks like Cyan background with black text in screenshot */
+    background: var(--primary-color);
+    color: black;
+    font-weight: 600;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-outline:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: white;
+}
+
+/* Visuals Side */
+.visual-container {
+    /* Using CSS to mimic the abstract mockup in screenshot */
+    position: relative;
+    height: 400px;
+    background: radial-gradient(circle at center, rgba(10, 10, 30, 0.8), transparent 70%);
+    border-radius: 20px;
+    /* Ideally we'd use the image, but we're replicating with CSS/divs */
+}
+
+/* Mockup Elements */
+.browser-mockup {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-30%, -50%);
+    width: 300px;
+    height: 180px;
+    background: rgba(20, 20, 35, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    z-index: 2;
+}
+
+.browser-header {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.red {
+    background: #ff5f56;
+}
+
+.yellow {
+    background: #ffbd2e;
+}
+
+.green {
+    background: #27c93f;
+}
+
+.browser-content .line {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+.line-1 {
+    width: 60%;
+    background: var(--secondary-color);
+    opacity: 0.5;
+}
+
+.line-2 {
+    width: 90%;
+}
+
+.line-3 {
+    width: 75%;
+}
+
+.code-icon,
+.stack-icon,
+.auth-icon {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: #0f0f24;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    font-family: monospace;
+    font-weight: bold;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.top-left {
+    top: 20%;
+    left: 0;
+    transform: rotate(-10deg);
+    color: var(--primary-color);
+}
+
+.top-right {
+    top: 10%;
+    right: 10%;
+    transform: rotate(5deg);
+}
+
+.bottom-left {
+    bottom: 15%;
+    left: 20%;
+    color: var(--primary-color);
+}
+
+/* Glow Effects */
+.glow {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    filter: blur(100px);
+    z-index: 1;
+    opacity: 0.15;
+    pointer-events: none;
+}
+
+.glow-1 {
+    background: var(--primary-color);
+    top: -100px;
+    left: -200px;
+}
+
+.glow-2 {
+    background: var(--secondary-color);
+    bottom: 0;
+    right: -100px;
+}
+
+@media (max-width: 900px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .status-badge {
+        margin: 0 auto 2rem;
+    }
+
+    .hero-description {
+        margin: 0 auto 2.5rem;
+    }
+
+    .visual-container {
+        display: none;
+        /* Simplify for mobile, focus on text */
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+}
